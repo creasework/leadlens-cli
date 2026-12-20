@@ -1,0 +1,28 @@
+{
+  "name": "leadlens-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI for deterministic B2B company & domain enrichment (40+ tech stack signals, email infra, key pages, socials, role emails) via LeadLens (Creasework).",
+  "bin": {
+    "leadlens": "./leadlens.js"
+  },
+  "main": "./leadlens.js",
+  "files": [
+    "leadlens.js",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "company-enrichment",
+    "domain-enrichment",
+    "tech-stack",
+    "clearbit-alternative",
+    "builtwith-alternative",
+    "b2b",
+    "cli"
+  ],
+  "author": "Creasework <hello@creasework.com>",
+  "homepage": "https://leadlens.creasework.com",
+  "license": "MIT"
+}
