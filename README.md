@@ -36,8 +36,10 @@ Point Claude, Cursor, Windsurf, or n8n at `https://leadlens.creasework.com/mcp` 
 | **Pro** *(Most Popular)* | **€99/mo** | €990/yr | **10,000 domains** + Batch API & CSV export |
 | **Agency** | **€249/mo** | €2,490/yr | **50,000 domains** + Batch API & CSV export |
 
-**1-Click Subscribe (mints API key automatically):** [Starter €39/mo](https://leadlens.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €99/mo**](https://leadlens.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €249/mo](https://leadlens.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [All plans & live demo](https://leadlens.creasework.com/pricing)
+**Plans (instant API key after checkout):** [Starter €39/mo](https://leadlens.creasework.com/pricing?ref=github) · [**Pro €99/mo**](https://leadlens.creasework.com/pricing?ref=github) · [Agency €249/mo](https://leadlens.creasework.com/pricing?ref=github) · [All plans & live demo](https://leadlens.creasework.com/pricing)
 
 ## Support & License
 
 MIT © [Creasework](https://creasework.com) · [leadlens.creasework.com](https://leadlens.creasework.com) · `hello@creasework.com`
+
+> **Founding Member rate:** 20% off first 3 months auto-applied at checkout via `FOUNDING20`.
