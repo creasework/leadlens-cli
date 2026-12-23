@@ -29,14 +29,15 @@ Point Claude, Cursor, Windsurf, or n8n at `https://leadlens.creasework.com/mcp` 
 
 ## Pricing (EUR — 2 Months Free on Annual)
 
-| Plan | Monthly | Annual | Included / mo |
+| Plan | Monthly *(FOUNDING20 × 3 mo)* | Annual | Included / mo |
 | :--- | ---: | ---: | :--- |
 | **Free** | €0 | €0 | **25 domains** (no signup) |
-| **Starter** | **€39/mo** | €390/yr | **2,500 domains** |
-| **Pro** *(Most Popular)* | **€99/mo** | €990/yr | **10,000 domains** + Batch API & CSV export |
-| **Agency** | **€249/mo** | €2,490/yr | **50,000 domains** + Batch API & CSV export |
+| **Solo** | **€7.20/mo** *(reg. €9)* | €90/yr | **500 domains** |
+| **Starter** | **€31.20/mo** *(reg. €39)* | €390/yr | **2,500 domains** |
+| **Pro** *(Most Popular)* | **€79.20/mo** *(reg. €99)* | €990/yr | **10,000 domains** + Batch API & CSV export |
+| **Agency** | **€199.20/mo** *(reg. €249)* | €2,490/yr | **40,000 domains** + Batch API & CSV export |
 
-**Plans (instant API key after checkout):** [Starter €39/mo](https://leadlens.creasework.com/pricing?ref=github) · [**Pro €99/mo**](https://leadlens.creasework.com/pricing?ref=github) · [Agency €249/mo](https://leadlens.creasework.com/pricing?ref=github) · [All plans & live demo](https://leadlens.creasework.com/pricing)
+**Plans (instant API key after checkout):** [Solo €7.20/mo](https://leadlens.creasework.com/pricing?ref=github) · [Starter €31.20/mo](https://leadlens.creasework.com/pricing?ref=github) · [**Pro €79.20/mo**](https://leadlens.creasework.com/pricing?ref=github) · [Agency €199.20/mo](https://leadlens.creasework.com/pricing?ref=github) · [All plans & live demo](https://leadlens.creasework.com/pricing)
 
 ## Support & License
 
