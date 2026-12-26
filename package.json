@@ -1,7 +1,7 @@
 {
   "name": "leadlens-cli",
   "version": "1.0.0",
-  "description": "Zero-dependency CLI for deterministic B2B company & domain enrichment (40+ tech stack signals, email infra, key pages, socials, role emails) via LeadLens (Creasework).",
+  "description": "Zero-dependency CLI for deterministic B2B company & domain enrichment (56 tech stack signals, email infra, key pages, socials, role emails) via LeadLens (Creasework).",
   "bin": {
     "leadlens": "./leadlens.js"
   },
@@ -19,6 +19,8 @@
     "tech-stack",
     "clearbit-alternative",
     "builtwith-alternative",
+    "model-context-protocol",
+    "mcp-server",
     "b2b",
     "cli"
   ],

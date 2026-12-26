@@ -1,15 +1,14 @@
 #!/usr/bin/env node
 'use strict';
 // Zero-dependency CLI for LeadLens (Creasework — https://leadlens.creasework.com).
-// Deterministic B2B company & domain enrichment: 40+ tech stack signals, email provider,
+// Deterministic B2B company & domain enrichment: 56 tech stack signals, email provider,
 // SPF/DMARC, key pages, socials & GDPR-clean role emails. Zero third-party LLM calls.
 
 const fs = require('fs');
 
 const DEFAULT_BASE = 'https://leadlens.creasework.com';
-const STARTER_URL = `${DEFAULT_BASE}/pricing?ref=github`;
-const PRO_URL = `${DEFAULT_BASE}/pricing?ref=github`;
-const AGENCY_URL = `${DEFAULT_BASE}/pricing?ref=github`;
+const PRICING_URL = `${DEFAULT_BASE}/pricing?ref=github`;
+const SUITE_PRICING_URL = 'https://creasework.com/pricing/';
 const BATCH_CHUNK = 25;
 
 function parseArgs(argv) {
@@ -38,7 +37,8 @@ function requireKey(flags) {
   if (!k) {
     console.error('Missing API key. Pass --api-key KEY or set LEADLENS_API_KEY.');
     console.error('Free key (25 domains/mo, no signup): leadlens free-key');
-    console.error(`Starter €39/mo (2,500 domains): ${STARTER_URL}`);
+    console.error(`Solo €7.20/mo (500 domains, FOUNDING20): ${PRICING_URL}`);
+    console.error(`Builder Pass €23.20/mo (all 7 APIs / 83 MCP tools, 7/7 instant): ${SUITE_PRICING_URL}`);
     process.exit(1);
   }
   return k;
@@ -52,7 +52,7 @@ function printHttpError(status, body, label) {
   } catch {}
   console.error(`Error (${label}, HTTP ${status}): ${msg}`);
   if (status === 401 || status === 402 || status === 429) {
-    console.error(`Upgrade (2 mo free annual): Starter €39/mo ${STARTER_URL} | Pro €99/mo (Batch+CSV) ${PRO_URL}`);
+    console.error(`Upgrade (FOUNDING20 -20% × 3 mo): Solo €7.20/mo / Pro (Batch+CSV) ${PRICING_URL} | Builder Pass €23.20/mo (7/7 instant) ${SUITE_PRICING_URL}`);
   }
 }
 
@@ -88,7 +88,7 @@ function readDomainsFile(filePath) {
 }
 
 function usage() {
-  console.log(`leadlens-cli — Deterministic B2B Company & Domain Enrichment (Creasework)
+  console.log(`leadlens-cli — Deterministic B2B Company & Domain Enrichment (56 Tech Signals, Creasework)
 
 Usage:
   leadlens free-key                                           Mint a free API key (25 domains/mo)
@@ -100,10 +100,11 @@ Env:
   LEADLENS_API_KEY   Your LeadLens API key
   LEADLENS_BASE_URL  Override API base URL (default ${DEFAULT_BASE})
 
-Plans (2 mo free annual):
-  Starter €39/mo  (2,500 domains)              ${STARTER_URL}
-  Pro     €99/mo  (10,000 domains + Batch/CSV) ${PRO_URL}
-  Agency  €249/mo (50,000 domains)             ${AGENCY_URL}`);
+Plans (FOUNDING20 -20% × 3 mo auto-applied; 2 mo free annual):
+  Solo    €7.20/mo  (reg. €9,   500 domains/mo)             ${PRICING_URL}
+  Starter €31.20/mo (reg. €39,  2,500 domains/mo)           ${PRICING_URL}
+  Pro     €79.20/mo (reg. €99,  10,000 domains + Batch/CSV) ${PRICING_URL}
+  Builder €23.20/mo (all 7 APIs / 83 MCP tools, 7/7 instant) ${SUITE_PRICING_URL}`);
 }
 
 async function main() {
